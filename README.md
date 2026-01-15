@@ -1,3 +1,3 @@
-Name: Khasanova Aliya Rafisovna
-Group: 5132704/30801
-Subject: "Software Engineering"
+ФИО: Хасанова Алия Рафисовна
+Группа: 5132704/30801
+Предмет: "Программная инженерия"
